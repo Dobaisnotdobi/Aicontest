@@ -100,11 +100,16 @@
       "article_id": "44",
       "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/44",
       "posted": "2026-11-30T09:05:21.944404+09:00"
+    },
+    {
+      "id": "2026-kwater-ai-5",
+      "title": "[11.20~12.06] 💧 제5회 대국민 K-water AI 경진대회",
+      "started": "2026-11-30T09:06:23.161967+09:00",
+      "official_url": "https://www.kwater.or.kr/kiwe/news/notiView.do?brdId=KW17&s_mid=2034&seq=141216",
+      "article_id": "45",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/45",
+      "posted": "2026-11-30T09:06:27.213050+09:00"
     }
   ],
-  "pending": {
-    "id": "2026-kwater-ai-5",
-    "title": "[11.20~12.06] 💧 제5회 대국민 K-water AI 경진대회",
-    "started": "2026-11-30T09:06:23.161967+09:00"
-  }
+  "pending": null
 }
