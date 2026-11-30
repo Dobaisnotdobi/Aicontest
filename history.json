@@ -82,11 +82,16 @@
       "article_id": "38",
       "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/38",
       "posted": "2026-11-23T09:06:52.003661+09:00"
+    },
+    {
+      "id": "2026-mjc-seoul-local-brand-ai",
+      "title": "[11.13~12.04] 🎬 서울 로컬브랜드 AI 기반 콘텐츠 마케팅 공모전",
+      "started": "2026-11-30T09:04:11.189573+09:00",
+      "official_url": "https://forms.gle/ncmpvXnUdYYBiXcX9",
+      "article_id": "43",
+      "url": "https://cafe.naver.com/f-e/cafes/31813012/articles/43",
+      "posted": "2026-11-30T09:04:16.360313+09:00"
     }
   ],
-  "pending": {
-    "id": "2026-mjc-seoul-local-brand-ai",
-    "title": "[11.13~12.04] 🎬 서울 로컬브랜드 AI 기반 콘텐츠 마케팅 공모전",
-    "started": "2026-11-30T09:04:11.189573+09:00"
-  }
+  "pending": null
 }
